@@ -1,5 +1,6 @@
-Welcome to the KeygripReloaded wiki!
-
+Welcome to the KeygripReloaded wiki!  
+  
+[日本語版](https://github.com/wataamewatagashi/KeygripReloaded/wiki/Tutorial(日本語))  
 This page introduces your first step to record your motion.   
   
 1. Open KeygripR's GUI(default F12).  
