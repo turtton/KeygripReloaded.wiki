@@ -3,15 +3,15 @@ Welcome to the KeygripReloaded wiki!
 This page introduces your first step to record your motion.   
   
 1. Open KeygripR's GUI(default F12).  
-![](https://imgur.com/pZAHn8b)
+![](https://i.imgur.com/pZAHn8b.png)
 
-2. Click upper left side(![](https://imgur.com/ZWTFsIk)) and write Scene Name.
-![](https://imgur.com/qiI4K9t)
+2. Click upper left side(![](https://i.imgur.com/ZWTFsIk.png)) and write Scene Name.
+![](https://i.imgur.com/qiI4K9t.png)
 
-3. Click bottom Left side(![](https://imgur.com/33Oijqh)) and write Action Name.
-![](https://imgur.com/wWr35zC)
+3. Click bottom Left side(![](https://i.imgur.com/33Oijqh.png)) and write Action Name.
+![](https://i.imgur.com/wWr35zC.png)
 
-4. Start recording(default F10)
-![](https://imgur.com/gtqZPCp)
+4. Start recording(default F10).
+![](https://i.imgur.com/gtqZPCp.png)
 
 5. Play entities(default F9)! enjoy!
