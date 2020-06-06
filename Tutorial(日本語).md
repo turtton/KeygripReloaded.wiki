@@ -1,4 +1,4 @@
-[In English](https://github.com/wataamewatagashi/KeygripReloaded/wiki/Tutorial)
+[In English](https://github.com/wataamewatagashi/KeygripReloaded/wiki/Tutorial)  
 ここではこのMODを使うための簡単なチュートリアルを紹介しています
 
 1. KeygripRのGUIを開きます(デフォルト:F12)
